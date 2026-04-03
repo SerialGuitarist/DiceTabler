@@ -1,0 +1,9 @@
+{
+	"id": "dice-tabler",
+	"name": "Dice Tabler",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Convert markdown lists into optimized dice tables. Perfect for D&D and tabletop RPG content.",
+	"author": "SerialGuitarist",
+	"isDesktopOnly": false
+}
