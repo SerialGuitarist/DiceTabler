@@ -2,6 +2,8 @@
 
 An Obsidian plugin that converts markdown lists into optimized dice tables. Perfect for D&D and tabletop RPG content creators. This was a script written for DataView until I started using [Quartz](https://quartz.jzhao.xyz/), which doesn't play too well with this kind of dynamic DataView operations, so this provides a way to have the functionality hardcoded into the md files.
 
+![demo](demo.gif)
+
 ## Features
 
 - **Convert lists to dice tables** — Turn any markdown list into a properly formatted dice table
